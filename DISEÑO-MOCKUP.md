@@ -32,11 +32,13 @@ Primeramente, nos enfocamos en el diseño de inicio, lo que el usuario vero al i
 
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/0bede122-386b-42db-8a8c-6fedba59bb2c)
+
 Nuestra página principal, solo da la bienvenida al usuario, para proceder a realizar alguna interacción con la página, tendremos que dar clic al botón de acceso, el cual nos dirigirá a una ventana en la cual nos conectaremos a nuestra billetera electrónica (NEAR)
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/0a219842-905b-49a5-9506-4e343bd17e8d)
 
-Si el usuario ya cuenta con una billetera solamente se conecta a esta, y podrá interactuar con nuestra página sin ningún problema. 
+Si el usuario ya cuenta con una billetera solamente se conecta a esta, y podrá interactuar con nuestra página sin ningún problema.
+ 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/98d0a26e-3418-4027-8c01-ab310de7220b)
 
 Por el contrario, si el usuario no tiene cuenta con una billetera electrónica, procederá a registrarse, para poder interactuar con nuestra página.
