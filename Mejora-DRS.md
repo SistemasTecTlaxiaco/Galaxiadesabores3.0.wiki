@@ -1,12 +1,12 @@
-                                                               INTRODUCCION
+                                                             INTRODUCCION
 
 El presente reporte documenta una interacción colaborativa entre los usuarios Ariel_Robotti y mab, llevada a cabo el 31 de febrero de 2024. Donde iniciamos la conversación manifestando su participación en un proyecto vinculado a Ingeniería de Proyectos (ICP) y solicitó asesoramiento y mejoras para el mismo. Este informe detalla la solicitud de colaboración, la presentación del proyecto a través de un enlace a GitHub, la respuesta positiva del colaborador Ariel_Robotti, y establece las acciones propuestas y próximos pasos.
 
 En la era de la Web 3.0, caracterizada por la inteligencia artificial, la descentralización y una interconexión sin precedentes, [GALAXIADESABORES] se presenta como un destacado pionero, aprovechando las tecnologías emergentes para potenciar la participación y personalización en la experiencia del usuario digital. La visión de [GALAXIADESABORES] es simple pero revolucionaria: empoderar a los usuarios en este nuevo panorama digital.
 Con el objetivo de enriquecer nuestro proyecto y maximizar su valor en la Web 3.0, nos propusimos realizar una entrevista con un experto en la materia. Previamente, elaboramos una presentación que resumía los requisitos funcionales y no funcionales de nuestro proyecto, junto con la propuesta de valor que lo sustentaba. Este documento serviría como base para la conversación con el experto.
 
-                                                       MEJORAS DE UN EXPERTO EN SONA 3 
-                                                           GALAXIADESABORESWEB3.0
+                                                   MEJORAS DE UN EXPERTO EN SONA 3 
+                                                       GALAXIADESABORESWEB3.0
 
 Lo primero que realizamos es contactar al experto Ariel_Robotti donde le consultaríamos la ayuda de asesorarnos para mejorar un poco más nuestro proyecto en lo cual le mandamos el mensaje pidiéndole ayuda.
 
@@ -37,7 +37,7 @@ Después de la revisión, Ariel_Robotti elogia la calidad general del proyecto, 
 
 A pesar de las áreas de mejora señaladas, Ariel_Robotti concluye el feedback elogiando nuevamente el proyecto en términos generales. Este intercambio colaborativo nos ofrece una visión constructiva y detallada para perfeccionar nuestro proyecto de Ingeniería de Proyectos (ICP) "GALAXIADESABORESWEB3.0".
 
-                                                   VALIDACION AH UN CLIENTE O EXPERTO
+                                                 VALIDACION AH UN CLIENTE O EXPERTO
 
 web 3.0 marca una transición hacia la inteligencia artificial, la descentralización y la interconexión sin precedentes. En este escenario dinámico, [GALAXIADESABORES] se posiciona como un pionero, aprovechando las tecnologías emergentes para potenciar la participación, la personalización en la experiencia del usuario. Nuestra visión en [GALAXIADESABORES] es simple pero revolucionaria: empoderar a los usuarios en la era digital.
 
@@ -68,7 +68,7 @@ Le dimos nuestro punto de vista sobre lo que queremos hacer con nuestro proyecto
 
 Una vez ya realizada la reunión con el experto nos dio unas ideas de cómo darle valor a nuestro proyecto en la web 3.0.
 
-                                                               OPINIONES DEL EXPERTO
+                                                       OPINIONES DEL EXPERTO
 
 • Destaca cómo la implementación de Blockchain garantizará la seguridad y la integridad de los datos del cliente, proveedor y productos.
 • Menciona cómo la descentralización mejora la resistencia a fallos y la transparencia en comparación con sistemas centralizados.
@@ -82,9 +82,10 @@ Una vez ya realizada la reunión con el experto nos dio unas ideas de cómo darl
 • Si es relevante, destaca cómo la implementación de la tecnología blockchain y la web 3.0 pueden tener un impacto positivo en la sostenibilidad y la responsabilidad social.
 • Menciona planes para futuras actualizaciones y cómo involucrarás a la comunidad en el desarrollo continuo de la aplicación.
  
-                                                                     Resultados
+                                                              Resultados
 La reunión con el experto proporcionó una serie de valiosos resultados que enriquecerán significativamente el desarrollo de [GALAXIADESABORES] en la Web 3.0
-                                                                     CONCLUCION
+
+                                                             CONCLUCION
 En conclusión, la interacción con Ariel_Robotti resultó en una revisión constructiva y positiva del proyecto "GALAXIADESABORESWEB3.0". Las sugerencias de corrección apuntan a mejorar aspectos formales del documento, mientras que la recomendación de dar más relevancia al planteamiento del problema y a la arquitectura de la solución busca mejorar la claridad y comprensión del proyecto. El elogio final refuerza la idea de que, a pesar de las áreas de mejora, el proyecto en general posee una estructura sólida y de calidad. Los próximos pasos podrían incluir la implementación de las sugerencias proporcionadas para perfeccionar y pulir el proyecto antes de su publicación final.
 
 La interacción con el experto en la reunión de Zoom ha resultado fundamental para enriquecer y fortalecer el proyecto [GALAXIADESABORES] en la era de la Web 3.0. Las valiosas opiniones y recomendaciones proporcionadas ofrecen una guía sólida para implementar mejoras significativas y asegurar la relevancia y eficacia de la aplicación en el entorno digital emergente.
