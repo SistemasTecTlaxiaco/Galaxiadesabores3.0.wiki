@@ -26,6 +26,14 @@ Ilustración 3: Pantalla de Productos.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/0134489a-de50-47b8-ac9b-87684dd95f2c)
 
+Ilustración 4: Pantalla de Producto_Paletas.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/1f3f2a3e-698e-4bc5-a941-1565ce3589bf)
+
+Ilustración 5: Pantalla de Producto_helados.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/47571c41-36de-4640-b8aa-85511c2b85d5)
+
 
 
 
