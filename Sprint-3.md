@@ -1,9 +1,6 @@
-                                                               INTRODUCCIÓN
-Los contratos inteligentes representan una innovación disruptiva en el campo de la tecnología blockchain, prometiendo transformar fundamentalmente la forma en que llevamos a cabo transacciones y gestionamos acuerdos comerciales. En esencia, un contrato inteligente es un conjunto de reglas y condiciones predefinidas, codificadas en software y ejecutadas de manera automática cuando se cumplen ciertos criterios específicos. Esta ejecución automática elimina la necesidad de intermediarios o terceros de confianza, ya que el contrato se ejecuta de forma descentralizada en la red blockchain.
-En un mundo cada vez más digitalizado, los contratos inteligentes ofrecen una serie de ventajas significativas. En primer lugar, garantizan un nivel de transparencia y seguridad sin precedentes. La información y las transacciones registradas en la blockchain son inmutables y verificables, lo que reduce el riesgo de fraude y manipulación. Además, al eliminar intermediarios, los contratos inteligentes pueden reducir costos y tiempos de procesamiento, agilizando los procesos comerciales y financieros.
-
-¿QUE SON LOS CONTRATOS INTELIGENTES?  
+CONTRATOS INTELIGENTES 
 Los contratos inteligentes son programas informáticos autoejecutables que se almacenan en una blockchain, una red descentralizada e inmutable. Estos contratos definen un conjunto de términos y condiciones que se cumplen automáticamente una vez que se satisfacen ciertos criterios, eliminando la necesidad de intermediarios y agilizando procesos.
+
  1.- Se le agrego la clase cliente en modelo.ts, con sus atributos como se muestra en la siguiente imagen. 
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/9fe6b6da-94d0-42c4-bde9-57b7981b69c0)
@@ -43,17 +40,20 @@ este sería el comando para ejecutar el contrato
 
 9.- acontiniacion se muestran los codigos terminados de Model.ts y el codigo de Contract.ts.
 
-CÓDIGO MODEL.TS.
+                                                     CÓDIGO MODEL.TS.
 
 
 export const POINT_ONE = '100000000000000000000000';
 
 export class PostedMessage {
+
   premium: boolean;
+
   sender: string;
+
   text: string;
 
-  constructor({ premium, sender, text }: { premium: boolean; sender: string; text: string }) {
+constructor({ premium, sender, text }: { premium: boolean; sender: string; text: string }) {
     this.premium = premium;
     this.sender = sender;
     this.text = text;
