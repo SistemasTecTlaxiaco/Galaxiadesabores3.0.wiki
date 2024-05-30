@@ -1,18 +1,11 @@
-                                                             INTRODUCCION
-
-El presente reporte documenta una interacción colaborativa entre los usuarios Ariel_Robotti y mab, llevada a cabo el 31 de febrero de 2024. Donde iniciamos la conversación manifestando su participación en un proyecto vinculado a Ingeniería de Proyectos (ICP) y solicitó asesoramiento y mejoras para el mismo. Este informe detalla la solicitud de colaboración, la presentación del proyecto a través de un enlace a GitHub, la respuesta positiva del colaborador Ariel_Robotti, y establece las acciones propuestas y próximos pasos.
-
-En la era de la Web 3.0, caracterizada por la inteligencia artificial, la descentralización y una interconexión sin precedentes, [GALAXIADESABORES] se presenta como un destacado pionero, aprovechando las tecnologías emergentes para potenciar la participación y personalización en la experiencia del usuario digital. La visión de [GALAXIADESABORES] es simple pero revolucionaria: empoderar a los usuarios en este nuevo panorama digital.
-Con el objetivo de enriquecer nuestro proyecto y maximizar su valor en la Web 3.0, nos propusimos realizar una entrevista con un experto en la materia. Previamente, elaboramos una presentación que resumía los requisitos funcionales y no funcionales de nuestro proyecto, junto con la propuesta de valor que lo sustentaba. Este documento serviría como base para la conversación con el experto.
-
                                                    MEJORAS DE UN EXPERTO EN SONA 3 
                                                        GALAXIADESABORESWEB3.0
 
-Lo primero que realizamos es contactar al experto Ariel_Robotti donde le consultaríamos la ayuda de asesorarnos para mejorar un poco más nuestro proyecto en lo cual le mandamos el mensaje pidiéndole ayuda.
+Lo primero que realizamos fue contactar al experto Ariel_Robotti, a quien le solicitamos ayuda en asesoramiento para la mejora de nuestro proyecto, para lo cual redactamos y enviamos el siguiente mensaje solicitando su ayuda.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/382b32c2-321d-49d8-bb8f-4e1b1413beee)
 
-El colaborador, experto Ariel_Robotti respondió, siendo dirigido específicamente a nosotros. Acepta revisar el repositorio y nos comentó que se pondría en contacto después de realizar la revisión.
+El colaborador, experto Ariel_Robotti respondió a nuestra petición, dirigiéndose específicamente a nosotros. Donde Acepta revisar nuestro repositorio y ponerse en contacto con nosotros después de realizar la revisión.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/2d630aaa-2b5d-4e96-ade3-ca8c2700574f)
 
