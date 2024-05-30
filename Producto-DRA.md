@@ -34,6 +34,34 @@ Ilustración 5: Pantalla de Producto_helados.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/47571c41-36de-4640-b8aa-85511c2b85d5)
 
+Ilustración 6: Productos_Paletas 
 
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/41fe76b2-b965-4903-bf45-af8de28e66b0)
+
+Ilustración 7: Productos_Helados
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/5b4213db-8a55-4cd4-aaf3-7f327eb09dd5)
+
+Ilustración 8: Pantalla de Pago con NEAR
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/744f9792-d9fa-4cc0-a614-89e525d8826d)
+
+Ilustración 9: Confirmación de Compra
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/ff375511-8d38-4382-9016-f619a92d4ce8)
+
+Ilustración 10: Procesamiento de Compra
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/c48e3438-7dd7-4cf6-8626-fcb9a57f4e32)
+
+Ilustración 28: Transacción Exitosa
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/573ef7a5-16cb-4965-9a13-b255707619cc)
+
+Ilustración 29: Pantalla de Compra Realizada.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/81a71474-65d3-4322-bf05-ea899724e90f)
+
+ 
 
 
