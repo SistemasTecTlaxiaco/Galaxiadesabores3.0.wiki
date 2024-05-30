@@ -1,7 +1,8 @@
 CONTRATOS INTELIGENTES 
+
 Los contratos inteligentes son programas informáticos autoejecutables que se almacenan en una blockchain, una red descentralizada e inmutable. Estos contratos definen un conjunto de términos y condiciones que se cumplen automáticamente una vez que se satisfacen ciertos criterios, eliminando la necesidad de intermediarios y agilizando procesos.
 
- 1.- Se le agrego la clase cliente en modelo.ts, con sus atributos como se muestra en la siguiente imagen. 
+1.- Se le agrego la clase cliente en modelo.ts, con sus atributos como se muestra en la siguiente imagen. 
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/9fe6b6da-94d0-42c4-bde9-57b7981b69c0)
 
@@ -47,17 +48,22 @@ export const POINT_ONE = '100000000000000000000000';
 
 export class PostedMessage {
 
-  premium: boolean;
+      premium: boolean;
 
-  sender: string;
+      sender: string;
 
-  text: string;
+      text: string;
 
 constructor({ premium, sender, text }: { premium: boolean; sender: string; text: string }) {
-    this.premium = premium;
-    this.sender = sender;
-    this.text = text;
-  }
+
+      this.premium = premium;
+
+      this.sender = sender;
+
+      this.text = text;
+
+   }
+
 }
 
 export class Cliente {
