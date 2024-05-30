@@ -76,3 +76,5 @@ Al finalizar la transacción, no dirigirá a la siguiente ventana, donde se agra
 Ilustración 13: Pantalla de Compra Realizada.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/a6107d1d-12c1-42cb-80d3-37ffe54104a9)
+
+                                                    DIAGRAMA DE CLASES
