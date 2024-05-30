@@ -18,6 +18,13 @@ Ilustración 1: INTERFAZ GRÁFICA (MOKUPS)_Pantalla de Inicio.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/def0e85f-b751-45c1-a554-c9c862b6f24c)
 
+Ilustración 2: Login NEAR Protocol.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/e5acbeb4-054f-48ce-8f2b-401e56d552ff)
+
+Ilustración 3: Pantalla de Productos.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/0134489a-de50-47b8-ac9b-87684dd95f2c)
 
 
 
