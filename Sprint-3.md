@@ -1,4 +1,4 @@
-CONTRATOS INTELIGENTES 
+                                              CONTRATOS INTELIGENTES 
 
 Los contratos inteligentes son programas informáticos autoejecutables que se almacenan en una blockchain, una red descentralizada e inmutable. Estos contratos definen un conjunto de términos y condiciones que se cumplen automáticamente una vez que se satisfacen ciertos criterios, eliminando la necesidad de intermediarios y agilizando procesos.
 
@@ -87,146 +87,200 @@ constructor({ nombre, direccion, telefono }: { nombre: string; direccion: string
 }
 
 export class Proveedor {
-  nombre: string;
-  telefono: string;
-  correo: string;
-  direccion: string;
 
-  constructor({ nombre, telefono, correo, direccion }: { nombre: string; telefono: string; correo: string; direccion: string }) {
-    this.nombre = nombre;
-    this.telefono = telefono;
-    this.correo = correo;
-    this.direccion = direccion;
+    nombre: string;
+
+    telefono: string;
+
+    correo: string;
+
+    direccion: string;
+
+constructor({ nombre, telefono, correo, direccion }: { nombre: string; telefono: string; correo: string; direccion: string }) {
+
+      this.nombre = nombre;
+
+      this.telefono = telefono;
+
+      this.correo = correo;
+
+      this.direccion = direccion;
+
   }
+
 }
 
 export class Producto {
-  nombre: string;
-  descripcion: string;
-  precio: number;
 
-  constructor({ nombre, descripcion, precio }: { nombre: string; descripcion: string; precio: number }) {
-    this.nombre = nombre;
-    this.descripcion = descripcion;
-    this.precio = precio;
+    nombre: string;
+
+    descripcion: string;
+
+    precio: number;
+
+constructor({ nombre, descripcion, precio }: { nombre: string; descripcion: string; precio: number }) {
+
+      this.nombre = nombre;
+
+      this.descripcion = descripcion;
+
+      this.precio = precio;
+
   }
+
 }
 
 export class Recompensa {
-  idRecompensa: number;
-  nombre: string;
-  cantidad: number;
 
-  constructor({ idRecompensa, nombre, cantidad }: { idRecompensa: number; nombre: string; cantidad: number }) {
-    this.idRecompensa = idRecompensa;
-    this.nombre = nombre;
-    this.cantidad = cantidad;
+    idRecompensa: number;
+
+    nombre: string;
+
+    cantidad: number;
+
+constructor({ idRecompensa, nombre, cantidad }: { idRecompensa: number; nombre: string; cantidad: number }) {
+
+      this.idRecompensa = idRecompensa;
+
+      this.nombre = nombre;
+
+      this.cantidad = cantidad;
+
   }
+
 }
 
-
-CÓDIGO CONTRACT.TS. 
+                                               CÓDIGO CONTRACT.TS. 
 
 import { NearBindgen, near, call, view, Vector } from 'near-sdk-js';
+
 import { POINT_ONE, PostedMessage, Cliente, Proveedor, Producto, Recompensa } from './model';
 
 @NearBindgen({})
+
 class GuestBook {
-  messages: Vector<PostedMessage> = new Vector<PostedMessage>("v-uid");
-  clientes: Vector<Cliente> = new Vector<Cliente>("c-uid");
-  proveedores: Vector<Proveedor> = new Vector<Proveedor>("p-uid");
-  productos: Vector<Producto> = new Vector<Producto>("pd-uid");
-  recompensas: Vector<Recompensa> = new Vector<Recompensa>("r-uid");
 
-  @call({ payableFunction: true })
-  // Public - Adds a new message.
-  add_message({ text }: { text: string }) {
-    // If the user attaches more than 0.1N the message is premium
-    const premium = near.attachedDeposit() >= BigInt(POINT_ONE);
-    const sender = near.predecessorAccountId();
+    messages: Vector<PostedMessage> = new Vector<PostedMessage>("v-uid");
 
-    // Create instance of PostedMessage using the constructor
-    const message = new PostedMessage({ premium, sender, text });
-    this.messages.push(message);
+    clientes: Vector<Cliente> = new Vector<Cliente>("c-uid");
+
+    proveedores: Vector<Proveedor> = new Vector<Proveedor>("p-uid");
+
+    productos: Vector<Producto> = new Vector<Producto>("pd-uid");
+
+    recompensas: Vector<Recompensa> = new Vector<Recompensa>("r-uid");
+
+@call({ payableFunction: true })
+
+add_message({ text }: { text: string }) {
+
+      const premium = near.attachedDeposit() >= BigInt(POINT_ONE);
+
+      const sender = near.predecessorAccountId();
+
+      const message = new PostedMessage({ premium, sender, text });
+
+      this.messages.push(message);
+
   }
 
   @call({})
-  // Public - Adds a new client.
-  add_client({ nombre, direccion, telefono }: { nombre: string; direccion: string; telefono: string }) {
-    const client = new Cliente({ nombre, direccion, telefono });
-    this.clientes.push(client);
-  }
 
-  @call({})
-  // Public - Adds a new provider.
-  add_provider({ nombre, telefono, correo, direccion }: { nombre: string; telefono: string; correo: string; direccion: string }) {
-    const provider = new Proveedor({ nombre, telefono, correo, direccion });
-    this.proveedores.push(provider);
-  }
+add_client({ nombre, direccion, telefono }: { nombre: string; direccion: string; telefono: string }) {
 
-  @call({})
-  // Public - Adds a new product.
-  add_product({ nombre, descripcion, precio }: { nombre: string; descripcion: string; precio: number }) {
-    const product = new Producto({ nombre, descripcion, precio });
-    this.productos.push(product);
-  }
+      const client = new Cliente({ nombre, direccion, telefono });
 
-  @call({})
-  // Public - Adds a new reward.
-  add_reward({ idRecompensa, nombre, cantidad }: { idRecompensa: number; nombre: string; cantidad: number }) {
-    const reward = new Recompensa({ idRecompensa, nombre, cantidad });
-    this.recompensas.push(reward);
-  }
+      this.clientes.push(client);
 
-  @view({})
-  // Returns an array of messages.
-  get_messages({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): PostedMessage[] {
-    return this.messages.toArray().slice(from_index, from_index + limit);
-  }
-
-  @view({})
-  // Returns an array of clients.
-  get_clients({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Cliente[] {
-    return this.clientes.toArray().slice(from_index, from_index + limit);
-  }
-
-  @view({})
-  // Returns an array of providers.
-  get_providers({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Proveedor[] {
-    return this.proveedores.toArray().slice(from_index, from_index + limit);
-  }
-
-  @view({})
-  // Returns an array of products.
-  get_products({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Producto[] {
-    return this.productos.toArray().slice(from_index, from_index + limit);
-  }
-
-  @view({})
-  // Returns an array of rewards.
-  get_rewards({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Recompensa[] {
-    return this.recompensas.toArray().slice(from_index, from_index + limit);
-  }
-
-  @view({})
-  total_messages(): number { return this.messages.length }
-
-  @view({})
-  total_clients(): number { return this.clientes.length }
-
-  @view({})
-  total_providers(): number { return this.proveedores.length }
-
-  @view({})
-  total_products(): number { return this.productos.length }
-
-  @view({})
-  total_rewards(): number { return this.recompensas.length }
 }
 
-                                                               CONCLUSIÓN 
+@call({})
 
-los contratos inteligentes emergen como una innovación tecnológica revolucionaria con el potencial de transformar la forma en que realizamos transacciones y gestionamos acuerdos comerciales en la era digital. Su capacidad para automatizar procesos, garantizar transparencia y seguridad, y eliminar intermediarios ofrece beneficios significativos en diversos sectores, desde las finanzas hasta la logística y más allá.
-Sin embargo, a pesar de sus promesas, los contratos inteligentes aún enfrentan desafíos importantes, incluida la seguridad cibernética, la regulación y la interoperabilidad entre diferentes plataformas blockchain. Superar estos obstáculos requerirá una combinación de avances tecnológicos, colaboración entre industrias y marcos regulatorios adaptados.
-A medida que la tecnología blockchain y los contratos inteligentes continúan evolucionando, es esencial abordar estos desafíos para realizar plenamente su potencial. Con un enfoque en la innovación responsable y la colaboración entre diferentes actores, los contratos inteligentes pueden desempeñar un papel fundamental en la creación de un futuro digital más eficiente, transparente y equitativo.
+  add_provider({ nombre, telefono, correo, direccion }: { nombre: string; telefono: string; correo: string; direccion: string }) {
 
+      const provider = new Proveedor({ nombre, telefono, correo, direccion });
+
+      this.proveedores.push(provider);
+  }
+
+@call({})
+
+add_product({ nombre, descripcion, precio }: { nombre: string; descripcion: string; precio: number }) {
+
+      const product = new Producto({ nombre, descripcion, precio });
+
+      this.productos.push(product);
+
+}
+
+@call({})
+
+add_reward({ idRecompensa, nombre, cantidad }: { idRecompensa: number; nombre: string; cantidad: number }) {
+
+      const reward = new Recompensa({ idRecompensa, nombre, cantidad });
+
+      this.recompensas.push(reward);
+
+}
+
+@view({})
+
+get_messages({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): PostedMessage[] {
+
+    return this.messages.toArray().slice(from_index, from_index + limit);
+
+}
+
+@view({})
+
+get_clients({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Cliente[] {
+
+    return this.clientes.toArray().slice(from_index, from_index + limit);
+
+}
+
+@view({})
+
+get_providers({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Proveedor[] {
+
+      return this.proveedores.toArray().slice(from_index, from_index + limit);
+
+}
+
+@view({})
+
+get_products({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Producto[] {
+
+    return this.productos.toArray().slice(from_index, from_index + limit);
+
+}
+
+@view({})
+
+get_rewards({ from_index = 0, limit = 10 }: { from_index: number, limit: number }): Recompensa[] {
+
+      return this.recompensas.toArray().slice(from_index, from_index + limit);
+
+}
+
+@view({})
+
+  total_messages(): number { return this.messages.length }
+
+@view({})
+
+  total_clients(): number { return this.clientes.length }
+
+@view({})
+
+  total_providers(): number { return this.proveedores.length }
+
+@view({})
+
+  total_products(): number { return this.productos.length }
+
+@view({})
+
+  total_rewards(): number { return this.recompensas.length }
+
+}
