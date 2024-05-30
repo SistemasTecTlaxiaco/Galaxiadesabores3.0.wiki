@@ -78,3 +78,30 @@ Ilustración 13: Pantalla de Compra Realizada.
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/a6107d1d-12c1-42cb-80d3-37ffe54104a9)
 
                                                     DIAGRAMA DE CLASES
+
+Clases a utilizar en el diagrama de clases.
+
+Ilustración 14: Clase Cliente.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/b8a81bbc-1842-4dfd-ad9c-8215db9fdddc)
+
+Ilustración 15: Clase Empleado.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/1e447ac8-1cf1-45ab-afbe-b8728c625c6e)
+
+Ilustración 16: Clase Producto.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/25ea2fa6-05d3-40e6-953d-82503969eb34)
+
+Ilustración 17: Clase Pedido.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/083bcb24-a6cb-4d49-9b01-bb71aa8180ad)
+
+Ilustración 18: Clase Inventario.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/787f6659-fe23-4376-8210-435cf89fa0ed)
+
+Ilustración 19: Clase Recompensa.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/fa86504b-1a99-4d79-af3c-eba4cc9c9a90)
+
