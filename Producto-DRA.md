@@ -54,14 +54,26 @@ Ilustración 10: Procesamiento de Compra
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/c48e3438-7dd7-4cf6-8626-fcb9a57f4e32)
 
-Ilustración 28: Transacción Exitosa
+Ilustración 11: Transacción Exitosa
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/573ef7a5-16cb-4965-9a13-b255707619cc)
 
-Ilustración 29: Pantalla de Compra Realizada.
+Ilustración 12: Pantalla de Compra Realizada.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/81a71474-65d3-4322-bf05-ea899724e90f)
 
+ 
+DIAGRAMA DE CLASES
+
+La primera tabla representa la clase Cliente en el diagrama de clases.
+
+Ilustración 13: Diagrama de Clases Cliente. 
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/398fd198-e523-4d14-a7bc-e3d4b6060ad7)
+
+Ilustración 14: Diagrama de Clases Empleado.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/396bb08f-23e8-490d-841f-f2bed2f41f4d)
  
 
 
