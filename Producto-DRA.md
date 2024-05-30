@@ -105,6 +105,8 @@ Ilustración 17: Diagrama de Clases.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/873f7b33-a6e1-4057-a9f0-2784891e595b)
 
+                                                   CONCLUCION
+El proyecto de implementación de un sistema de gestión para una heladería mediante Smart Contracts en la plataforma blockchain busca abordar los desafíos comunes en la industria de la restauración, tales como la gestión eficaz de operaciones y la seguridad de las transacciones. Al utilizar la descentralización y la transparencia inherentes a la tecnología blockchain, se pretende simplificar los procesos internos de la heladería y mejorar la confianza y seguridad de los clientes. A través de la encapsulación de información y métodos en clases como Cliente, Empleado, Producto, Pedido, Inventario y Recompensas, se establece una estructura sólida para la gestión eficiente de pedidos, empleados, inventario y programas de recompensas.
 
 
  
