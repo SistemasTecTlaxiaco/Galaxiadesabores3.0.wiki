@@ -62,20 +62,28 @@ constructor({ premium, sender, text }: { premium: boolean; sender: string; text:
 
       this.text = text;
 
-   }
+    }
 
 }
 
 export class Cliente {
-  nombre: string;
-  direccion: string;
-  telefono: string;
 
-  constructor({ nombre, direccion, telefono }: { nombre: string; direccion: string; telefono: string }) {
-    this.nombre = nombre;
-    this.direccion = direccion;
-    this.telefono = telefono;
-  }
+     nombre: string;
+
+     direccion: string;
+
+     telefono: string;
+
+constructor({ nombre, direccion, telefono }: { nombre: string; direccion: string; telefono: string }) {
+
+      this.nombre = nombre;
+
+      this.direccion = direccion;
+
+      this.telefono = telefono;
+
+    }
+
 }
 
 export class Proveedor {
