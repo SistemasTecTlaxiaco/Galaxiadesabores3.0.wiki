@@ -39,32 +39,40 @@ Ilustración 6: Pantalla de Producto_helados.
 
 Dependiendo del producto que el usuario decida adquirir, todos arrojara una ventana con el precio del producto, como se muestra a continuación.
 
+Ilustración 7: Productos_Paletas
+
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/d06c7d64-3629-4a13-a75e-561e3e358a00)
+
+Ilustración 8: Productos_Helados
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/2cbd189c-1b4c-479b-86d6-aae1a5eb9859)
 
 Si el usuario decide comprar el producto, simplemente tiene que dar clic en el botón que dice comprar, y este lo dirigirá a la siguiente ventana.
 
+Ilustración 9: Pantalla de Pago con NEAR
+
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/3d3f24fa-584c-46df-87f8-32bad8007b67)
 
 Si el usuario da clic en pagar, nos llevara a la ventana de confirmación.
+
+Ilustración 10: Confirmación de Compra
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/7a400a00-d3c2-4a06-9ac2-b6f82241171c)
 
 Se procesa el pago 
 
+Ilustración 11: Procesamiento de Compra
+
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/650e9b16-b260-4f90-b605-4e9445d68792)
 
 Y nos arrojara la ventana de transacción exitosa. 
+
+Ilustración 12: Transacción Exitosa
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/a2e6dc7c-0f6a-4d0c-91d7-6e8f068f4437)
 
 Al finalizar la transacción, no dirigirá a la siguiente ventana, donde se agradece su compra y obtienen un pequeño regalo de 2 NEARS. 
 
+Ilustración 13: Pantalla de Compra Realizada.
+
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/125328277/a6107d1d-12c1-42cb-80d3-37ffe54104a9)
-
-                                                                RESULTADOS
-El resultado es una plataforma de compra de paletas y helados tradicionales que cumple con los estándares de usabilidad, con características innovadoras respaldad por tecnologías innovadoras, proporcionando nuevas experiencias para el usuario y su forma de compra, además de que el usuario recibe recompensas, y esto forma una nueva interacción con los posibles clientes. 
-
-                                                                CONCLUSIÓN
- El comprender y realizar los mockups son una herramienta clave en la ingeniería de software dirigida a la web 3.0. Permitan a los diseñadores y desarrolladores visualizar cómo será la interfaz de usuario final, hacer cambios y pruebas de usabilidad antes de construir el producto real, comunicar el diseño a los interesados y crear interfaces de usuario que sean fáciles de usar, atractivas y que respondan a las necesidades del usuario. El desarrollar los mockups hace capaz de mejorar la experiencia del usuario final. Al proporcionar una vista previa de la interfaz de usuario, los diseñadores y desarrolladores pueden identificar problemas y mejorar la usabilidad y la accesibilidad de la interfaz antes de que se implemente. Esto ayuda a garantizar que la interfaz de usuario sea fácil de usar, intuitiva y satisfactoria para los usuarios finales. Podemos decir que los objetivos principales de los mockups en el desarrollo de software son permitir a los diseñadores y desarrolladores hacer cambios y mejoras tempranas en el diseño, comunicar las ideas de manera efectiva a los interesados y mejorar la experiencia del usuario final
