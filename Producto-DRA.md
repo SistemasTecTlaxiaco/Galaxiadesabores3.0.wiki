@@ -63,7 +63,7 @@ Ilustración 12: Pantalla de Compra Realizada.
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/81a71474-65d3-4322-bf05-ea899724e90f)
 
  
-DIAGRAMA DE CLASES
+                                                          DIAGRAMA DE CLASES
 
 La primera tabla representa la clase Cliente en el diagrama de clases.
 
@@ -75,5 +75,37 @@ Ilustración 14: Diagrama de Clases Empleado.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/396bb08f-23e8-490d-841f-f2bed2f41f4d)
  
+La clase Producto encapsula la información sobre los helados disponibles en la heladería, incluyendo su nombre, descripción y precio.
 
+Ilustración 15: Diagrama de Clases Producto.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/a6172db9-b4a3-4f9c-add7-8e39b343fbcd)
+
+La clase Pedido representa la información esencial de un pedido en la heladería. Almacena los productos solicitados, la información del cliente y del empleado, así como el estado actual del pedido. 
+
+Ilustración 16: Diagrama de Clases Pedido.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/39daae7c-6256-43e1-8515-83a1f1106f16)
+
+La clase Inventario es responsable de mantener un registro de los productos disponibles en la heladería. Ofrece métodos para agregar, eliminar y actualizar el stock de productos, lo que garantiza que el inventario esté siempre actualizado y refleje con precisión los productos disponibles para su venta.
+
+Ilustración 17: Diagrama de Clases Inventario.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/5c70eeda-efea-4d0f-8246-6fb2ce95b8d7)
+
+La clase recompensas es responsable de mantener un registro de los pedidos disponibles en la heladería y con base a eso dar un premio por las compras acumuladas.
+
+Ilustración 17: Diagrama de Clases Recompensas.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/020a2326-082e-422c-a4f4-48c8a8cc2148)
+
+El diagrama de clases muestra la estructura básica del sistema de gestión de una heladería, incluyendo las entidades principales y sus relaciones. Estas entidades y sus interacciones son fundamentales para el funcionamiento eficiente de la heladería, desde la recepción de pedidos hasta la entrega final de productos a los clientes.
+
+Ilustración 17: Diagrama de Clases.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/873f7b33-a6e1-4057-a9f0-2784891e595b)
+
+
+
+ 
 
