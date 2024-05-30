@@ -105,3 +105,28 @@ Ilustración 19: Clase Recompensa.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/fa86504b-1a99-4d79-af3c-eba4cc9c9a90)
 
+DIAGRAMA DE CLASES
+
+El diagrama de clases muestra la estructura básica del sistema de gestión de una heladería, incluyendo las entidades principales y sus relaciones. Estas entidades y sus interacciones son fundamentales para el funcionamiento eficiente de la heladería, desde la recepción de pedidos hasta la entrega final de productos a los clientes.
+
+Ilustración 20: Diagrama de Clase.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/89291e93-20ed-4f52-a11b-9ca3720b8a1d)
+
+Código assembly 
+
+Como ultimo de nuestro reporte agregamos el código assembly de nuestros diagramas de clases en este caso nuestro proyecto se centró en NEAR donde a continuación se muestra el código assembly en NEAR. Donde cada línea de código esta explicado.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/e148da91-ec4c-4a34-886e-fef2140fd827)
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/a9be1948-2ce6-421e-a0ba-4e723708db52)
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/e3e7ef4d-ff6b-49a7-b8ea-250c41ead006)
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/b55538e9-bb2c-4732-8ecf-54b528d89a0d)
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/ce4adbc4-dad5-4510-b111-cc914b9edd7c)
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/c13904a9-b012-446a-9481-a82f4bd9adf6)
+
+
