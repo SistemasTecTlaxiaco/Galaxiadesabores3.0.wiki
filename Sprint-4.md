@@ -1,4 +1,4 @@
-                                      PRUEBAS UNITARIAS
+                                                PRUEBAS UNITARIAS
 
 Para empezar tuvimos que crear la carpeta proyrcto_pruebas, para lo cual tuvimos que ocupar el comando “mkdir”. Para posteriormente mover la carpeta proyrcto_pruebas a contract.ts
 
@@ -23,3 +23,17 @@ Una vez creada la carpeta test, le agregamos código al test para así poder eje
 Una vez agregado el código al test, procedimos a ejecutar la prueba con npm test. Para así descartar errores y poder continuar.
 
 ![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/87e09e26-3a70-4058-8768-c7f6420cc064)
+
+Una ves echo los anterior procedemos a realizar las pruebas, a continuación, se muestra la creación de la prueba de búsqueda de productos y se muestran los resultados de la prueba correctamente.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/b9e3b4e2-a545-417b-9623-d6f8deb31a93)
+
+Después se realizó la prueba de eliminación de algún producto.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/ce4cd634-a6a4-41a3-9262-b2c0d4a58923)
+
+Posteriormente se realizo la prueba para agregar un producto, mostrando a continuación cómo se realizo y la ejecución con ningún error en la creación de dicha prueba.
+
+![image](https://github.com/SistemasTecTlaxiaco/Galaxiadesabores3.0/assets/99665184/ea677f06-73ea-4b89-901c-1a44b096dd4e)
+
+
